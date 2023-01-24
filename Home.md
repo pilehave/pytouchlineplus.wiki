@@ -1,0 +1,1 @@
+This fork exposes more features from the Touchline controller - useful in most cases, but primarily made for use in Home Assistant.
